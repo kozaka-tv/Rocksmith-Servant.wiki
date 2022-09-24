@@ -13,7 +13,3 @@ Novelists - Joie de vivre
 Biffy Clyro - Sounds Like Balloons  
 Body Count - Born Dead  
 The Tragically Hip - The Rules  
-
-Mi van itt?  
-Nem értem!
-
